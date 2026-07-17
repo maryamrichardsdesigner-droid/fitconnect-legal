@@ -1,0 +1,15 @@
+title: FitConnect Legal
+description: Privacy Policy and Terms of Service for the FitConnect mobile app.
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+
+# Avoid building unrelated stuff
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# Friendly URLs
+permalink: pretty
